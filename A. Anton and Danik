@@ -1,0 +1,41 @@
+using System;
+using System.Linq;
+namespace ConsoleApp1
+{
+    internal class Program
+    {
+       
+        static void Main(string[] args)
+        {
+            int a = 0, d = 0;
+
+            int n = int.Parse(Console.ReadLine());
+
+            string s = Console.ReadLine();
+
+            foreach(var e in s)
+            {
+                if (e == 'A')
+                {
+                    a++;
+                }
+                else
+                {
+                    d++;
+                }
+            }
+            if (a == d)
+            {
+                Console.WriteLine("Friendship");
+            }else if (a > d)
+            {
+                Console.WriteLine("Anton");
+            }
+            else
+            {
+                Console.WriteLine("Danik");
+            }
+
+        }
+    }
+}
